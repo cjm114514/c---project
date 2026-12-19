@@ -1,36 +1,26 @@
 #define _CRT_SECURE_NO_WARNINGS
 #include"main.h"
 int main()
-{
+{//é‡åˆ°æœ€å¤§çš„é—®é¢˜æ˜¯å¦‚æœç©å®¶è¾“å…¥äº†éæ•´å‹çš„æ•°æ®ï¼Œå°±ä¼šå¾ªç¯å¡æ­»ï¼Œç”¨getcharè§£å†³äº†
 	srand((unsigned int)time(NULL));
-	x:
-	menu();
-	int input = 0;
-	int z = scanf("%d", &input);
-	if (z != 1)
+	int input,c = 0;
+	do
 	{
-		while (getchar() != '\n');
+		menu();
+		scanf("%d",&input);
+		while ((c = getchar()) != '\n' && c != EOF);
+		if (input == 1) 
 		{
-			printf("ÊäÈë´íÎó£¬ÇëÊäÈë0»ò1\n");
-			goto x;
-		}
-	}
-	while (input)
-	{
-		if (input == 1)
-		{
+			printf("å¼€å§‹æ¸¸æˆ\n");
 			game();
-			break;
 		}
 		if (input == 0)
 		{
-			printf("ÒÑÍË³öÓÎÏ·\n");
+			printf("å·²é€€å‡ºæ¸¸æˆ\n");
 			return 0;
 		}
 		else
-		{
-			printf("ÊäÈë´íÎó£¬ÇëÊäÈë1»ò0\n");
-			scanf("%d", &input);
-		}
-	}
+			printf("è¾“å…¥é”™è¯¯ï¼Œè¯·ä»æ–°è¾“å…¥1æˆ–0\n");
+	} while (input);
 }
+
