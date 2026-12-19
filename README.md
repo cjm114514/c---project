@@ -14,7 +14,5 @@ getchar函数
 基础指针
 数组
 if条件语句，while循环
-goto语句
-if while语句
 define宏定义
 
